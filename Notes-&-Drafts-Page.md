@@ -13,8 +13,8 @@ The Second section of this docs is the Notes and Drafts Page where we input our 
 <br/>
 
 ## Notes
-### AP <Notes>
-([my notes focus more on the use of other online platforms like socmed rather than online sites]())
+### AP \<Notes\>
+([my notes focus more on the use of other online platforms like socmed rather than online sites](#comments))
 disruptive technology or innovation: Online news sites and their innovative use of social media to deliver content. It is a disruptive technology or innovation because
 1. It makes use of the Internet and online platforms to deliver content in forms that diverge from tradition
 2. It uses social media in a way that it was not originally designed for because its nature suited the delivery of a particular news event; it repurposed social media and gave it a different use. For example, local events and disasters are covered real-time and uninterrupted by news reporters as live updates on Twitter, or streamed live on Facebook and YouTube. Unlike how delivery of the same ongoing events or breaking news are broadcasted intermittently through television and radio news.
@@ -28,7 +28,7 @@ For example, it is easy for the younger generation to find the topics they are i
 On the other hand, today's technology has also impacted local and international cable TV providers and television stations or networks as everything has become available online at a cheaper price and with more convenience and portability.
 ***
 
-### JP <Notes>
+### JP \<Notes\>
 (My research gives support to [AP's notes](Notes-&-Drafts-Page#ap-). Its focuses on Online News on Social Media)
 
 Assessing technology if it’s disruptive we need to look into its nature.
@@ -65,7 +65,7 @@ Reuters Institute Digital News Report study shows that:
 - Social media connected digital journalism (a combination of multimedia forms) and head-to-head discussion which allows users to communicate with one another and proceed to continuous conversations regarding different topics such as news.
 ***
 
-### MDr <Notes>
+### MDr \<Notes\>
 (my notes are focused on the decline of the circulation of newspapers due to the presence of the internet; to be paraphrased later)
 - The newsprint industry has experienced two disruptions due to innovation: the first was due to the advent of television in the 1950s then the second and seemingly fatal one is due to the advent of the internet. Because news nowadays can be widely and easily accessed through devices with an internet connection, a decline in readership led to a domino effect thereby resulting in a plummet in circulation, ad revenue and classified advertising. (Onikoyi, 2020).  
 - In numbers gathered by the Pew Research Center in the US, newspaper circulation had its lowest decline in 2018 by 8% (about 28.6M) for weekdays and 9% (30.8M) for Sundays. A 62% decline in advertising revenue dwindled during the decade prior while “layoffs continue to pummel U.S. newspapers” as experienced in the same year by the 27% of news agencies with previous lucrative Sunday circulations. Despite all of this, most Americans (71%) were still under the impression that their local papers are still financially staying afloat even if only 14% of them supported the latter through subscriptions, membership and donations. (Grieco, 2020).
@@ -79,7 +79,7 @@ http://news.google.com/newspapers?id=fDQpAAAAIBAJ&sjid=M4MDAAAAIBAJ&pg=7122,7819
 #### Comment/s:
 To [AP](#ap-): Found [2019 stats](https://www.google.com/url?q=https://www.google.com/url?sa%3Dt%26rct%3Dj%26q%3D%26esrc%3Ds%26source%3Dweb%26cd%3D%26ved%3D2ahUKEwj7z8my4LTtAhX8FVkFHdh0AcMQFjABegQIARAC%26url%3Dhttp%253A%252F%252Fwww.sws.org.ph%252Fdownloads%252Fmedia_release%252Fpr20190629%252520-%252520SWR2019-I%252520Social%252520Media%252520Habits%252520and%252520Political%252520Use%252520(special%252520report).pdf%26usg%3DAOvVaw1vnfZIS-_c-Tv92EInmmTc&sa=D&ust=1607796593938000&usg=AOvVaw02E6Zw32xj6fLV_g4TJxlq) to [consolidate focus in the Philippine context](#ap-) 
 ***
-<br/>
+***
 ## Drafts
 ### When did the massive shift from newspapers to social media happened?
 (By MDr)
@@ -116,7 +116,7 @@ _Also please see this website dedicated to watching the death of newspapers:_
 _http://newspaperdeathwatch.com/about-2/_
 
 ***
-<br/>
+***
 ## Sources used:
 **KP <Links>**
 For Disruptive technology meaning (interpreted/paraphrased) https://openviewpartners.com/blog/11-disruptive-innovation-examples-and-why-uber-and-tesla-dont-make-the-cut/?fbclid=IwAR187yirV4DLSMxtHqQaVIV6b0ZVErqAr5NVgt2-KSpERiNGyijOc_un3Lw#.X8NHC2gzbIW
@@ -133,4 +133,4 @@ Onikoyi, O. (2020, February 6). Disruptive innovation in the newspaper industry.
 
 https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&cad=rja&uact=8&ved=2ahUKEwjU4L3tvLXtAhWrGVkFHaHlD78QFjABegQIAhAC&url=https%3A%2F%2Fwww.upmgphilippines.com%2Fwp-content%2Fuploads%2F2019%2F10%2FJay-Bautista.pdf%3Fx20589&usg=AOvVaw3LgkFXXnyx7l2lXb6ITjyA
 
-
+***
