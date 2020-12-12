@@ -28,15 +28,15 @@ For example, it is easy for the younger generation to find the topics they are i
 On the other hand, today's technology has also impacted local and international cable TV providers and television stations or networks as everything has become available online at a cheaper price and with more convenience and portability.
 
 ## JP <Notes>
-(My research gives support to AP’s notes. Its focuses on Online News on Social Media)
+(My research gives support to [AP's notes](wiki/Notes-&-Drafts-Page#ap-). Its focuses on Online News on Social Media)
 Assessing technology if it’s disruptive we need to look into its nature.
-Impactful and affects other technologies
--Immediate availability of news on social media or online as a whole shatters the competitive nature of traditional media which are not followed anymore
--Social Media News (Also, Online news in general) normalizes the distribution of the information which was formerly distributed by traditional media.
-Makes Possible one or more new technologies, processes, or applications.
--Social media has the capabilities that enable users to gather information, build communities, and actively interact with old or recent news.
--Making news contents are changing. Offers a user/reader/listener focused news contents such as comments, videos, and etc.
--Suits different preferences of users. The capability of having access to news and socializing with other people on a single platform at the same time satisfies a lot of users making it successful.
+### Impactful and affects other technologies
+- Immediate availability of news on social media or online as a whole shatters the competitive nature of traditional media which are not followed anymore
+- Social Media News (Also, Online news in general) normalizes the distribution of the information which was formerly distributed by traditional media.
+### Makes Possible one or more new technologies, processes, or applications.
+- Social media has the capabilities that enable users to gather information, build communities, and actively interact with old or recent news.
+- Making news contents are changing. Offers a user/reader/listener focused news contents such as comments, videos, and etc.
+- Suits different preferences of users. The capability of having access to news and socializing with other people on a single platform at the same time satisfies a lot of users making it successful.
 Alters the rate of change of a technical development
 JP <Notes> (The following study in this section is found in one of my sources)
 Reuters Institute Digital News Report study shows that:
