@@ -19,9 +19,9 @@ To find out more about our strengths and weaknesses in this project, see Member'
 ***
 
 ### Navigate your way through our Wiki:
-- Member's Page
-- Notes & Drafts
-- Final Draft
+- [Member's Page](Members'-Page)
+- [Notes & Drafts](Notes-&-Drafts-Page)
+- [Final Draft]
 ***
 
 
