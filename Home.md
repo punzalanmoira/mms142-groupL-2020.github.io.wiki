@@ -15,7 +15,7 @@ We are **Group L** of **MMS 142 A.Y. 2020-2021 First Trimester**. Our group is c
 - RADIN, MARJORIE IVANA MARIE C. (2017-30833) (`@mimcee`)
 - QUILARIO, JEREMY () ()
 
-To find out more about our strengths and weaknesses in this project, see Member's Page.
+To find out more about our strengths and weaknesses in this project, see [Member's Page](Members'-Page).
 ***
 
 ### Navigate your way through our Wiki:
