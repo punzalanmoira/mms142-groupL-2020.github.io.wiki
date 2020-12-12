@@ -29,7 +29,7 @@ On the other hand, today's technology has also impacted local and international 
 ***
 
 ### JP \<Notes\>
-(My research gives support to [AP's notes](Notes-&-Drafts-Page#ap-). Its focuses on Online News on Social Media)
+(My research gives support to [AP's notes](Notes-&-Drafts-Page#ap-notes). Its focuses on Online News on Social Media)
 
 Assessing technology if it’s disruptive we need to look into its nature.
 
@@ -77,7 +77,7 @@ https://news.google.com/newspapers?id=GRsmAAAAIBAJ&sjid=dloDAAAAIBAJ&pg=6628,265
 http://news.google.com/newspapers?id=fDQpAAAAIBAJ&sjid=M4MDAAAAIBAJ&pg=7122,7819048&dq=compuserve&hl=en
 ***
 #### Comment/s:
-To [AP](#ap-): Found [2019 stats](https://www.google.com/url?q=https://www.google.com/url?sa%3Dt%26rct%3Dj%26q%3D%26esrc%3Ds%26source%3Dweb%26cd%3D%26ved%3D2ahUKEwj7z8my4LTtAhX8FVkFHdh0AcMQFjABegQIARAC%26url%3Dhttp%253A%252F%252Fwww.sws.org.ph%252Fdownloads%252Fmedia_release%252Fpr20190629%252520-%252520SWR2019-I%252520Social%252520Media%252520Habits%252520and%252520Political%252520Use%252520(special%252520report).pdf%26usg%3DAOvVaw1vnfZIS-_c-Tv92EInmmTc&sa=D&ust=1607796593938000&usg=AOvVaw02E6Zw32xj6fLV_g4TJxlq) to [consolidate focus in the Philippine context](#ap-) 
+To [AP](#ap-notes): Found [2019 stats](https://www.google.com/url?q=https://www.google.com/url?sa%3Dt%26rct%3Dj%26q%3D%26esrc%3Ds%26source%3Dweb%26cd%3D%26ved%3D2ahUKEwj7z8my4LTtAhX8FVkFHdh0AcMQFjABegQIARAC%26url%3Dhttp%253A%252F%252Fwww.sws.org.ph%252Fdownloads%252Fmedia_release%252Fpr20190629%252520-%252520SWR2019-I%252520Social%252520Media%252520Habits%252520and%252520Political%252520Use%252520(special%252520report).pdf%26usg%3DAOvVaw1vnfZIS-_c-Tv92EInmmTc&sa=D&ust=1607796593938000&usg=AOvVaw02E6Zw32xj6fLV_g4TJxlq) to [consolidate focus in the Philippine context](#ap-notes) 
 ***
 ***
 ## Drafts
