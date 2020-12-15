@@ -1,4 +1,4 @@
-The Second section of this docs is the Notes and Drafts Page where we input our notes and our research without the need to regard for cohesiveness with the other members, it will be arranged and beta-read in the Final Stage of the docs. Contributions added are notated with our initials (ex. `**KP:** <notes>`). [Refer to Members' Page to know who's who](Member'-Page).
+The Second section of this docs is the Notes and Drafts Page where we input our notes and our research without the need to regard for cohesiveness with the other members, it will be arranged and beta-read in the Final Stage of the docs. Contributions added are notated with our initials (ex. `**KP:** <notes>`). [Refer to About Use to know who's who](About-Us).
 
 ## Guide and objectives:
 - define and describe disruptive technologies, give an example of a disruptive technology
@@ -13,7 +13,7 @@ The Second section of this docs is the Notes and Drafts Page where we input our 
 <br/>
 
 ## Notes
-### AP \<Notes\>
+### [AP](About-Us) \<Notes\>
 ([my notes focus more on the use of other online platforms like socmed rather than online sites](#comments))
 disruptive technology or innovation: Online news sites and their innovative use of social media to deliver content. It is a disruptive technology or innovation because
 1. It makes use of the Internet and online platforms to deliver content in forms that diverge from tradition
@@ -28,7 +28,7 @@ For example, it is easy for the younger generation to find the topics they are i
 On the other hand, today's technology has also impacted local and international cable TV providers and television stations or networks as everything has become available online at a cheaper price and with more convenience and portability.
 ***
 
-### JP \<Notes\>
+### [JP](About-Us)JP \<Notes\>
 (My research gives support to [AP's notes](Notes-&-Drafts-Page#ap-notes). Its focuses on Online News on Social Media)
 
 Assessing technology if it’s disruptive we need to look into its nature.
@@ -65,7 +65,7 @@ Reuters Institute Digital News Report study shows that:
 - Social media connected digital journalism (a combination of multimedia forms) and head-to-head discussion which allows users to communicate with one another and proceed to continuous conversations regarding different topics such as news.
 ***
 
-### MDr \<Notes\>
+### [MDr](About-Us) \<Notes\>
 (my notes are focused on the decline of the circulation of newspapers due to the presence of the internet; to be paraphrased later)
 - The newsprint industry has experienced two disruptions due to innovation: the first was due to the advent of television in the 1950s then the second and seemingly fatal one is due to the advent of the internet. Because news nowadays can be widely and easily accessed through devices with an internet connection, a decline in readership led to a domino effect thereby resulting in a plummet in circulation, ad revenue and classified advertising. (Onikoyi, 2020).  
 - In numbers gathered by the Pew Research Center in the US, newspaper circulation had its lowest decline in 2018 by 8% (about 28.6M) for weekdays and 9% (30.8M) for Sundays. A 62% decline in advertising revenue dwindled during the decade prior while “layoffs continue to pummel U.S. newspapers” as experienced in the same year by the 27% of news agencies with previous lucrative Sunday circulations. Despite all of this, most Americans (71%) were still under the impression that their local papers are still financially staying afloat even if only 14% of them supported the latter through subscriptions, membership and donations. (Grieco, 2020).
