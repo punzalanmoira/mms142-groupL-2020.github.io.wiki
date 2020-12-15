@@ -28,7 +28,7 @@ For example, it is easy for the younger generation to find the topics they are i
 On the other hand, today's technology has also impacted local and international cable TV providers and television stations or networks as everything has become available online at a cheaper price and with more convenience and portability.
 ***
 
-### [JP](About-Us)JP \<Notes\>
+### [JP](About-Us) \<Notes\>
 (My research gives support to [AP's notes](Notes-&-Drafts-Page#ap-notes). Its focuses on Online News on Social Media)
 
 Assessing technology if it’s disruptive we need to look into its nature.
