@@ -19,7 +19,7 @@ To find out more about our strengths and weaknesses in this project, see [Member
 ***
 
 ### Navigate your way through our Wiki:
-- [About Us](About Us)
+- [About Us](About-Us)
 - [Notes & Drafts](Notes-&-Drafts-Page)
 - [Final Draft](Final-Draft-Page)
 ***
