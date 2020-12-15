@@ -118,15 +118,15 @@ _http://newspaperdeathwatch.com/about-2/_
 ***
 ***
 ## Sources used:
-**KP <Links>**
+**[KP](About-Us) \<Links\>**
 For Disruptive technology meaning (interpreted/paraphrased) https://openviewpartners.com/blog/11-disruptive-innovation-examples-and-why-uber-and-tesla-dont-make-the-cut/?fbclid=IwAR187yirV4DLSMxtHqQaVIV6b0ZVErqAr5NVgt2-KSpERiNGyijOc_un3Lw#.X8NHC2gzbIW
 
-**JP <Links>**
+**[JP](About-Us) \<Links\>**
 Donoghue, K. L. (2016). Social Media News as Disruptive Technology. Retrieved December 04, 2020, from https://ir.inflibnet.ac.in/bitstream/1944/2047/1/43.pdf
 
 National Research Council. 2010. Persistent Forecasting of Disruptive Technologies Chapter 3: The Nature of Disruptive Technologies. Retrieved December 04, 2020 from https://www.nap.edu/read/12557/chapter/5
 
-**MDr <links>**
+**[MDr](About-Us) \<Links\>**
 Grieco, E. (2020, May 30). Fast facts about the newspaper industry’s financial struggles as McClatchy files for bankruptcy. Pew Research Center. https://www.pewresearch.org/fact-tank/2020/02/14/fast-facts-about-the-newspaper-industrys-financial-struggles/
 
 Onikoyi, O. (2020, February 6). Disruptive innovation in the newspaper industry. Medium. https://olaonikoyi.medium.com/disruptive-innovation-in-the-newspaper-industry-9f1ef24a9740
