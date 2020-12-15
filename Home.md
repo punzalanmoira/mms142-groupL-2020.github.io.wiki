@@ -11,15 +11,15 @@ We are **Group L** of **MMS 142 A.Y. 2020-2021 First Trimester**. Our group is c
 - PIL, APRIL ROSE B. (2014-67661) (`@aprilrpil`)
 - PILE, KELSEY TIMMERIE V. (2019-30483) (`@k-timmerie`)
 - PROTUSADA, JANELLE MICA O. (2017-31124) (`@JMi03`)
-- PUNZALAN, MOIRA () (`@punzalanmoira`)
+- PUNZALAN, MOIRA (2019-01275) (`@punzalanmoira`)
 - RADIN, MARJORIE IVANA MARIE C. (2017-30833) (`@mimcee`)
-- QUILARIO, JEREMY () ()
+- QUILARIO, JEREMY (2015-10259) ('@writerinthedark23')
 
 To find out more about our strengths and weaknesses in this project, see [Member's Page](Members'-Page).
 ***
 
 ### Navigate your way through our Wiki:
-- [Member's Page](Members'-Page)
+- [About Us](About Us)
 - [Notes & Drafts](Notes-&-Drafts-Page)
 - [Final Draft](Final-Draft-Page)
 ***
