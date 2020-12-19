@@ -12,6 +12,7 @@ We started creating the team's website by following the simple steps instructed 
 2. We activated or launched our webpages through the method[<sup>1</sup>](https://docs.github.com/en/free-pro-team@latest/github/working-with-github-pages/creating-a-github-pages-site#creating-your-site) of creating a new branch called "`gh-pages`".
 3. A GitHub Pages hosted static [Jekyll Theme](https://docs.github.com/en/free-pro-team@latest/github/working-with-github-pages/about-github-pages-and-jekyll), called "[Slate](https://github.com/pages-themes/slate)," was selected.
 4. The default branch is then switched from "main" to "`gh-pages`". 
+<br/>
 
 ## Creating the Contents or Webpages
 The first time our repository's GitHub Pages was initialized, it automatically displayed the only Markdown file as the website's content. In order to change the landing page of the site, we needed to create an index file, first, in Markdown text language and file. After the first webpage is created (i.e., `index.md`), the other contents of the site were created next similarly as markdown or .md files.
@@ -33,15 +34,18 @@ Basically, there are three main file folders of the repository which will affect
 
 ### 1. Create the files and paths of the essential elements of the site
 Using the guide provided in the theme's [README documentation](https://github.com/pages-themes/slate/blob/master/README.md):
-1. **The `_config.yml` file or theme's metadata**: We added the following lines to the group repository's `_config.yml` below the opening line already there:
+
+#### The `_config.yml` file or theme's metadata:
+1. We added the following lines to the group repository's `_config.yml` below the opening line already there:
 
 | Sample | Changes to `_config.yml` |
 | --- | --- |
 | `title: [The title of your site]` | `title: Online News Sites as Disruptive Technology` |
 | `description: [A short description of your site's purpose]` | `description: This webpage discusses how online distribution of news through online sites, with the addition of social media, is now a new current and common means for publishers to disseminate information to the public, and how people receive these.` |
 
-2. Create a file called `/assets/css/style.scss` in our site to add custom styles to the stylesheet.
-3. Add the following content to the top of the file, exactly as shown to retain the theme's stylesheet:
+#### Custom CSS stylesheet:
+1. Create a file called `/assets/css/style.scss` in our site to add custom styles to the stylesheet.
+2. Add the following content to the top of the file, exactly as shown to retain the theme's stylesheet:
 ```
 ---
 ---
@@ -49,7 +53,18 @@ Using the guide provided in the theme's [README documentation](https://github.co
 @import "{{ site.theme }}";
 
 ```
-And add any custom CSS (or Sass, including imports) you'd like immediately after the @import line. Since we didn't plan on changing the theme's Sass variables, we didn't set new values before the @import line in our stylesheet.
+3. And add any custom CSS (or Sass, including imports) you'd like immediately after the `@import line`. Since we didn't plan on changing the theme's Sass variables, we didn't set new values before the `@import` line in our stylesheet.
+
+#### Layouts
+To change the theme's HTML layout:
+1. [Copy the original template](https://github.com/pages-themes/slate/blob/master/_layouts/default.html) from the theme's repository
+*(Pro-tip: click "raw" to make copying easier)*
+
+2. Create a file called `/_layouts/default.html` in your site
+3. Paste the default layout content copied in the first step
+4. Customize the layout as you'd like
+
+<br/>
 
 ### 2. Apply the layouts to the pages and create the navigation bar
 Using `[gh-pages-template](https://kutaybs.com/gh-pages-template/setup)` setup as guide:
@@ -57,10 +72,14 @@ Using `[gh-pages-template](https://kutaybs.com/gh-pages-template/setup)` setup a
 
 2.
 
+<br/>
+
 ### 3. Customize the style of the website
 
 #### The navigation bar
 
 #### The banner
+
+<br/>
 
 ## Problems Encountered and Solutions
