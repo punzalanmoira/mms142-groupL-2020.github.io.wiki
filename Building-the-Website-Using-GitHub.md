@@ -167,9 +167,6 @@ ul.topnav li a:hover {
 }
 
 ```
-
-#### The banner
-
 <br/>
 
 ## Problems Encountered and Solutions
