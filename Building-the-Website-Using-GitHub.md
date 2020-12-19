@@ -30,7 +30,7 @@ To create the navigation bar, we needed to study how the theme was constructed f
 Basically, there are three main file folders of the repository which will affect the appearance of the website:
 1. the `/root` folder of the active branch (which is in this case, the "`gh-pages`" branch) which is where the files of the webpages or content are stored as markdown files. (Markdown files with a hashtag (`#`) in front of their names are pages hidden from the website or its visitors)
 2. `_layouts` folder which will contain an HTML file called `default.html` that will serve as the layout template of the website's pages.
-3. `assets/css` which will contain the stylesheet used in the site. The folder where images that will be used in the site will be stored in the same parent folder `assets` but in a different folder, called `src`. We followed the naming convention instructed by the jekyll theme we used.
+3. `assets/css` which will contain the stylesheet used in the site. The folder where images that will be used in the site will be stored in the same parent folder `assets` but in a different folder, called `images`. We followed the naming convention instructed by the jekyll theme we used.
 
 ### 1. Create the files and paths of the essential elements of the site
 Using the guide provided in the theme's [README documentation](https://github.com/pages-themes/slate/blob/master/README.md):
@@ -68,9 +68,10 @@ To change the theme's HTML layout:
 
 ### 2. Apply the layouts to the pages and create the navigation bar
 Using `[gh-pages-template](https://kutaybs.com/gh-pages-template/setup)` setup as guide:
-1. 
+1. To apply the layout:
 
-2.
+2. To add links to the navigation bar:
+
 
 <br/>
 
