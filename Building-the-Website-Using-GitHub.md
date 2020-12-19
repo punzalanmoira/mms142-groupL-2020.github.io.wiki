@@ -1,3 +1,5 @@
+Link to Website: https://punzalanmoira.github.io/mms142-groupL-2020.github.io/
+
 As our team were not familiar with using GitHub at the start of making the website, we first familiarized ourselves with its basic environment with the help of its guides and tutorials:
 - https://guides.github.com/activities/hello-world/#branch
 - https://docs.github.com/en/free-pro-team@latest/github/writing-on-github
